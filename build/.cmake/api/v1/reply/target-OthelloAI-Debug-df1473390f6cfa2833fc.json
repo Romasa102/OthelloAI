@@ -48,6 +48,21 @@
 		"major" : 2,
 		"minor" : 9
 	},
+	"compileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "SFML::Graphics::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "SFML::Window::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "SFML::System::@6890427a1f51a3e7e1df"
+		}
+	],
 	"compileGroups" : 
 	[
 		{
@@ -69,7 +84,7 @@
 			{
 				"backtraces" : 
 				[
-					1
+					2
 				],
 				"standard" : "20"
 			},
@@ -91,11 +106,18 @@
 				"role" : "flags"
 			},
 			{
-				"fragment" : "-lcurses",
+				"backtrace" : 2,
+				"fragment" : "/usr/lib/libsfml-graphics.so.3.0.2",
 				"role" : "libraries"
 			},
 			{
-				"fragment" : "-lform",
+				"backtrace" : 2,
+				"fragment" : "/usr/lib/libsfml-window.so.3.0.2",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "/usr/lib/libsfml-system.so.3.0.2",
 				"role" : "libraries"
 			}
 		],
@@ -105,11 +127,15 @@
 	[
 		{
 			"backtrace" : 2,
-			"fragment" : "/usr/lib/libcurses.so"
+			"id" : "SFML::Graphics::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 2,
-			"fragment" : "/usr/lib/libform.so"
+			"id" : "SFML::Window::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "SFML::System::@6890427a1f51a3e7e1df"
 		}
 	],
 	"name" : "OthelloAI",

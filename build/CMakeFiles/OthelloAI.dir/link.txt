@@ -1,1 +1,1 @@
-/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/OthelloAI.dir/link.d CMakeFiles/OthelloAI.dir/src/main.cpp.o CMakeFiles/OthelloAI.dir/src/Board.cpp.o CMakeFiles/OthelloAI.dir/src/AI.cpp.o -o OthelloAI  -lcurses -lform
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/OthelloAI.dir/link.d CMakeFiles/OthelloAI.dir/src/main.cpp.o CMakeFiles/OthelloAI.dir/src/Board.cpp.o CMakeFiles/OthelloAI.dir/src/AI.cpp.o -o OthelloAI  /usr/lib/libsfml-graphics.so.3.0.2 /usr/lib/libsfml-window.so.3.0.2 /usr/lib/libsfml-system.so.3.0.2

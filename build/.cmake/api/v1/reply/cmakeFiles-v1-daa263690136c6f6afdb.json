@@ -192,39 +192,36 @@
 			"path" : "/usr/share/cmake/Modules/Platform/Linker/Linux-GNU.cmake"
 		},
 		{
-			"isCMake" : true,
 			"isExternal" : true,
-			"path" : "/usr/share/cmake/Modules/FindCurses.cmake"
+			"path" : "/usr/lib/cmake/SFML/SFMLConfigVersion.cmake"
 		},
 		{
-			"isCMake" : true,
 			"isExternal" : true,
-			"path" : "/usr/share/cmake/Modules/CheckLibraryExists.cmake"
+			"path" : "/usr/lib/cmake/SFML/SFMLConfig.cmake"
 		},
 		{
-			"isCMake" : true,
 			"isExternal" : true,
-			"path" : "/usr/share/cmake/Modules/FindPkgConfig.cmake"
+			"path" : "/usr/lib/cmake/SFML/SFMLSystemSharedTargets.cmake"
 		},
 		{
-			"isCMake" : true,
 			"isExternal" : true,
-			"path" : "/usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake"
+			"path" : "/usr/lib/cmake/SFML/SFMLSystemSharedTargets-release.cmake"
 		},
 		{
-			"isCMake" : true,
 			"isExternal" : true,
-			"path" : "/usr/share/cmake/Modules/FindPackageMessage.cmake"
+			"path" : "/usr/lib/cmake/SFML/SFMLWindowSharedTargets.cmake"
 		},
 		{
-			"isCMake" : true,
 			"isExternal" : true,
-			"path" : "/usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake"
+			"path" : "/usr/lib/cmake/SFML/SFMLWindowSharedTargets-release.cmake"
 		},
 		{
-			"isCMake" : true,
 			"isExternal" : true,
-			"path" : "/usr/share/cmake/Modules/FindPackageMessage.cmake"
+			"path" : "/usr/lib/cmake/SFML/SFMLGraphicsSharedTargets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "/usr/lib/cmake/SFML/SFMLGraphicsSharedTargets-release.cmake"
 		}
 	],
 	"kind" : "cmakeFiles",

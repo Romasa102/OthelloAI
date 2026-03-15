@@ -128,8 +128,9 @@ OthelloAI: CMakeFiles/OthelloAI.dir/src/Board.cpp.o
 OthelloAI: CMakeFiles/OthelloAI.dir/src/AI.cpp.o
 OthelloAI: CMakeFiles/OthelloAI.dir/build.make
 OthelloAI: CMakeFiles/OthelloAI.dir/compiler_depend.ts
-OthelloAI: /usr/lib/libcurses.so
-OthelloAI: /usr/lib/libform.so
+OthelloAI: /usr/lib/libsfml-graphics.so.3.0.2
+OthelloAI: /usr/lib/libsfml-window.so.3.0.2
+OthelloAI: /usr/lib/libsfml-system.so.3.0.2
 OthelloAI: CMakeFiles/OthelloAI.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/masaakim/Documents/GitHub/OthelloAI/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable OthelloAI"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/OthelloAI.dir/link.txt --verbose=$(VERBOSE)

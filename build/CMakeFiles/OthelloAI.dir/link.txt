@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/OthelloAI.dir/link.d CMakeFiles/OthelloAI.dir/src/main.cpp.o CMakeFiles/OthelloAI.dir/src/Board.cpp.o CMakeFiles/OthelloAI.dir/src/AI.cpp.o -o OthelloAI  -lcurses -lform

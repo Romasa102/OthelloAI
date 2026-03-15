@@ -1,0 +1,3 @@
+/home/masaakim/Documents/GitHub/OthelloAI/build/CMakeFiles/OthelloAI.dir
+/home/masaakim/Documents/GitHub/OthelloAI/build/CMakeFiles/edit_cache.dir
+/home/masaakim/Documents/GitHub/OthelloAI/build/CMakeFiles/rebuild_cache.dir
